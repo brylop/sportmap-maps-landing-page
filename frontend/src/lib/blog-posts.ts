@@ -35,6 +35,7 @@ import { montarAcademiaPosts } from "./blog/montar-academia";
 import { temporadaPosts } from "./blog/temporada";
 import { pagos2Posts } from "./blog/pagos-2";
 import { futbolEntrenamientoPosts } from "./blog/futbol-entrenamiento";
+import { futbolEntrenamiento2Posts } from "./blog/futbol-entrenamiento-2";
 import { rendimientoDeportivoPosts } from "./blog/rendimiento-deportivo";
 import { entrenamientoMultideportePosts } from "./blog/entrenamiento-multideporte";
 
@@ -591,6 +592,7 @@ export const blogPosts: BlogPost[] = [
   ...temporadaPosts,
   ...pagos2Posts,
   ...futbolEntrenamientoPosts,
+  ...futbolEntrenamiento2Posts,
   ...rendimientoDeportivoPosts,
   ...entrenamientoMultideportePosts,
 ];

@@ -209,13 +209,13 @@ export function SEOFooter() {
           
           {/* Legal Links */}
           <div className="flex flex-wrap justify-center gap-4 mt-4 pt-4 border-t border-sport-border">
-            <Link to="/privacidad" className="text-xs text-sport-text-muted hover:text-sport-primary transition-colors">
+            <a href="https://app.sportmaps.co/politica-de-privacidad" className="text-xs text-sport-text-muted hover:text-sport-primary transition-colors">
               Política de Privacidad
-            </Link>
+            </a>
             <span className="text-sport-border">|</span>
-            <Link to="/terminos" className="text-xs text-sport-text-muted hover:text-sport-primary transition-colors">
+            <a href="https://app.sportmaps.co/terminos-y-condiciones" className="text-xs text-sport-text-muted hover:text-sport-primary transition-colors">
               Términos y Condiciones
-            </Link>
+            </a>
           </div>
           
           <p className="text-center text-xs text-sport-text-muted mt-4">

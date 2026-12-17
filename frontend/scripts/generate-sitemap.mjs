@@ -54,8 +54,7 @@ const STATIC_ROUTES = [
   { loc: '/sobre-nosotros', changefreq: 'monthly', priority: '0.7' },
   { loc: '/partners', changefreq: 'monthly', priority: '0.7' },
   { loc: '/ayuda', changefreq: 'monthly', priority: '0.8' },
-  { loc: '/terminos', changefreq: 'yearly', priority: '0.4' },
-  // /privacidad y /tratamiento-datos NO van: vercel.json las redirige a
+  // /terminos, /privacidad y /tratamiento-datos NO van: vercel.json las redirige a
   // app.sportmaps.co, y Google no quiere URLs que redirigen en el sitemap.
 ];
 

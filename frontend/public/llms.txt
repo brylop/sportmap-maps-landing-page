@@ -225,6 +225,6 @@ Mercado: Colombia (precios y facturación en pesos colombianos). Sede: Bogotá, 
 
 ## Optional
 
-- [Términos y condiciones](https://sportmaps.co/terminos)
-- [Política de privacidad](https://sportmaps.co/privacidad)
+- [Términos y condiciones](https://app.sportmaps.co/terminos-y-condiciones)
+- [Política de privacidad](https://app.sportmaps.co/politica-de-privacidad)
 - [Tratamiento de datos](https://sportmaps.co/tratamiento-datos)

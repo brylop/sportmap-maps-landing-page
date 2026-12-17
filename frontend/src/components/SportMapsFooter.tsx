@@ -181,13 +181,13 @@ export function SportMapsFooter() {
             © {new Date().getFullYear()} SportMaps. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4 text-xs">
-            <Link to="/privacidad" className="text-muted-foreground hover:text-sport-primary transition-colors">
+            <a href="https://app.sportmaps.co/politica-de-privacidad" className="text-muted-foreground hover:text-sport-primary transition-colors">
               Política de Privacidad
-            </Link>
+            </a>
             <span className="text-border">|</span>
-            <Link to="/terminos" className="text-muted-foreground hover:text-sport-primary transition-colors">
+            <a href="https://app.sportmaps.co/terminos-y-condiciones" className="text-muted-foreground hover:text-sport-primary transition-colors">
               Términos y Condiciones
-            </Link>
+            </a>
           </div>
         </div>
       </div>

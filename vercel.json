@@ -5,6 +5,31 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/terminos",
+      "destination": "https://app.sportmaps.co/terminos-y-condiciones",
+      "permanent": false
+    },
+    {
+      "source": "/terminos-y-condiciones",
+      "destination": "https://app.sportmaps.co/terminos-y-condiciones",
+      "permanent": false
+    },
+    {
+      "source": "/terms",
+      "destination": "https://app.sportmaps.co/terminos-y-condiciones",
+      "permanent": false
+    },
+    {
+      "source": "/politica-de-privacidad",
+      "destination": "https://app.sportmaps.co/politica-de-privacidad",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://app.sportmaps.co/politica-de-privacidad",
+      "permanent": false
+    },
+    {
       "source": "/privacidad",
       "destination": "https://app.sportmaps.co/politica-de-privacidad",
       "permanent": false
