@@ -34,6 +34,9 @@ import { comparativas3Posts } from "./blog/comparativas-3";
 import { montarAcademiaPosts } from "./blog/montar-academia";
 import { temporadaPosts } from "./blog/temporada";
 import { pagos2Posts } from "./blog/pagos-2";
+import { futbolEntrenamientoPosts } from "./blog/futbol-entrenamiento";
+import { rendimientoDeportivoPosts } from "./blog/rendimiento-deportivo";
+import { entrenamientoMultideportePosts } from "./blog/entrenamiento-multideporte";
 
 export type BlogCategory =
   | "Casos de éxito"
@@ -587,6 +590,9 @@ export const blogPosts: BlogPost[] = [
   ...montarAcademiaPosts,
   ...temporadaPosts,
   ...pagos2Posts,
+  ...futbolEntrenamientoPosts,
+  ...rendimientoDeportivoPosts,
+  ...entrenamientoMultideportePosts,
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
