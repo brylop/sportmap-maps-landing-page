@@ -1,7 +1,7 @@
 [
  {
   "city": null,
-  "name": "Carmel Club",
+  "name": "Carmel Club Campestre",
   "slug": "carmel-club",
   "staff": [
    {
@@ -41,7 +41,20 @@
     "age_max": null,
     "age_min": null,
     "location": "",
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha principal F11"
+     },
+     {
+      "day": 0,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha principal F11"
+     }
+    ],
     "age_group": null,
     "accepts_new": true,
     "price_monthly": 0
@@ -65,7 +78,20 @@
     "age_max": null,
     "age_min": null,
     "location": "",
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha fut 8"
+     },
+     {
+      "day": 0,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha fut 8"
+     }
+    ],
     "age_group": null,
     "accepts_new": true,
     "price_monthly": 0
@@ -77,7 +103,20 @@
     "age_max": null,
     "age_min": null,
     "location": "",
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha futbol 8"
+     },
+     {
+      "day": 0,
+      "end": "13:00",
+      "time": "11:30",
+      "place": "Cancha futbol 8"
+     }
+    ],
     "age_group": null,
     "accepts_new": true,
     "price_monthly": 0
@@ -89,7 +128,20 @@
     "age_max": null,
     "age_min": null,
     "location": "",
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "11:00",
+      "time": "10:00",
+      "place": "Cancha futbol 8"
+     },
+     {
+      "day": 0,
+      "end": "11:00",
+      "time": "10:00",
+      "place": "Cancha futbol 8"
+     }
+    ],
     "age_group": null,
     "accepts_new": true,
     "price_monthly": 0
@@ -118,11 +170,11 @@
     "is_main": true
    }
   ],
-  "logo_url": null,
+  "logo_url": "https://luebjarufsiadojhvxgi.supabase.co/storage/v1/object/public/school-assets/logos/374a6716-af42-4745-afe1-8d089153e01b/logo.jpg",
   "verified": false,
   "is_client": true,
   "price_from": null,
-  "updated_at": "2026-10-08T17:17:24.128215-05:00",
+  "updated_at": "2026-11-12T14:58:54.183331-05:00",
   "description": null,
   "school_type": "hybrid",
   "business_hours": null,
@@ -136,6 +188,10 @@
    {
     "full_name": "DUVAN DAZA",
     "specialty": "coach"
+   },
+   {
+    "full_name": "Immer Besser",
+    "specialty": null
    },
    {
     "full_name": "Juan Felipe Arzuza Bossa",
@@ -419,7 +475,7 @@
   "verified": false,
   "is_client": true,
   "price_from": null,
-  "updated_at": "2026-10-15T12:43:28.15427-05:00",
+  "updated_at": "2026-12-15T07:01:55.517482-05:00",
   "description": null,
   "school_type": "club",
   "business_hours": null,
@@ -548,461 +604,9 @@
   "verified": false,
   "is_client": true,
   "price_from": null,
-  "updated_at": "2026-10-11T09:48:39.034557-05:00",
+  "updated_at": "2026-10-28T18:19:57.775642-05:00",
   "description": null,
   "school_type": "hybrid",
-  "business_hours": null,
-  "cover_image_url": null
- },
- {
-  "city": "BOGOTA",
-  "name": "DYNASTY VOLLEY CLUB",
-  "slug": "dynasty-volley-club",
-  "staff": [
-   {
-    "full_name": "ANGEL NICOLAS FORERO GOMEZ",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "Brayan Lopez Romero",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "EDISON RODRIGUEZ OSPINA",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "GIOVANNI AVILA",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "JUAN DIEGO CARDENAS CUBILLOS",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "LAURA MARIANA AVILA BARRERA",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "LUIS DAVID VARGAS BENAVIDES",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "NICOLAS ALVAREZ SARMIENTO",
-    "specialty": "Voleibol"
-   },
-   {
-    "full_name": "RICARDO PARDO GUTIERREZ",
-    "specialty": "Voleibol"
-   }
-  ],
-  "teams": [
-   {
-    "name": "INFANTIL FEMENINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 1,
-      "end": "20:30",
-      "time": "18:30",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 3,
-      "end": "20:30",
-      "time": "18:30",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "13:00",
-      "time": "11:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "13:00",
-      "time": "11:00",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "INFANTIL MASCULINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 2,
-      "end": "20:30",
-      "time": "18:30",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 4,
-      "end": "20:30",
-      "time": "18:30",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "09:00",
-      "time": "07:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "10:00",
-      "time": "08:00",
-      "place": "Cancha externa Asoalsacia"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "INTERMEDIO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 1,
-      "end": "18:00",
-      "time": "16:00",
-      "group": "Origen",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 3,
-      "end": "18:00",
-      "time": "16:00",
-      "group": "Origen",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 5,
-      "end": "18:00",
-      "time": "16:00",
-      "group": "Origen",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "09:00",
-      "time": "07:00",
-      "group": "Origen",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "11:30",
-      "time": "09:30",
-      "group": "Origen",
-      "place": "Cancha externa Asoalsacia"
-     },
-     {
-      "day": 2,
-      "end": "18:00",
-      "time": "16:00",
-      "group": "Evolución",
-      "place": "Cancha externa Nido del Colibrí"
-     },
-     {
-      "day": 4,
-      "end": "18:00",
-      "time": "16:00",
-      "group": "Evolución",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "11:30",
-      "time": "09:30",
-      "group": "Evolución",
-      "place": "Cancha externa Asoalsacia"
-     },
-     {
-      "day": 0,
-      "end": "09:00",
-      "time": "07:00",
-      "group": "Evolución",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "JUVENIL MAYORES FEMENINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": null,
-    "age_group": null,
-    "accepts_new": false,
-    "price_monthly": 0
-   },
-   {
-    "name": "JUVENIL MAYORES MASCULINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 2,
-      "end": "22:00",
-      "time": "20:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 5,
-      "end": "22:00",
-      "time": "20:00",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "MENORES FEMENINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 2,
-      "end": "19:00",
-      "time": "17:00",
-      "group": "White",
-      "place": "Cancha externa Nido del Colibrí"
-     },
-     {
-      "day": 4,
-      "end": "19:00",
-      "time": "17:00",
-      "group": "White",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "11:30",
-      "time": "09:30",
-      "group": "White",
-      "place": "Cancha externa Asoalsacia"
-     },
-     {
-      "day": 0,
-      "end": "09:00",
-      "time": "07:00",
-      "group": "White",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 2,
-      "end": "20:30",
-      "time": "18:30",
-      "group": "Selección",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 4,
-      "end": "20:30",
-      "time": "18:30",
-      "group": "Selección",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 5,
-      "end": "20:30",
-      "time": "18:30",
-      "group": "Selección",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "MENORES MASCULINO",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 2,
-      "end": "18:00",
-      "time": "16:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 4,
-      "end": "18:00",
-      "time": "16:00",
-      "place": "Cancha externa Nido del Colibrí"
-     },
-     {
-      "day": 6,
-      "end": "11:30",
-      "time": "09:30",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "11:30",
-      "time": "09:30",
-      "place": "Cancha externa Asoalsacia"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "MINIVOLLEY BENJAMINES",
-    "level": "beginner",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 1,
-      "end": "19:00",
-      "time": "17:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 3,
-      "end": "19:00",
-      "time": "17:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 6,
-      "end": "10:00",
-      "time": "08:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "10:00",
-      "time": "08:00",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "NUEVA ERA",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 2,
-      "end": "19:00",
-      "time": "17:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 3,
-      "end": "19:00",
-      "time": "17:00",
-      "place": "Cancha externa Nido del Colibrí"
-     },
-     {
-      "day": 5,
-      "end": "18:00",
-      "time": "16:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 0,
-      "end": "11:30",
-      "time": "09:30",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "SENIORS",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": [
-     {
-      "day": 1,
-      "end": "22:00",
-      "time": "20:00",
-      "place": "Coliseo Dynasty DC"
-     },
-     {
-      "day": 4,
-      "end": "22:00",
-      "time": "20:00",
-      "place": "Coliseo Dynasty DC"
-     }
-    ],
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 0
-   }
-  ],
-  "sports": [
-   "VOLLEYBALL"
-  ],
-  "branches": [
-   {
-    "lat": null,
-    "lng": null,
-    "city": "BOGOTA",
-    "name": "Coliseo Dynasty",
-    "address": "Cl. 12 Bis #71g-09",
-    "is_main": true
-   }
-  ],
-  "logo_url": "https://luebjarufsiadojhvxgi.supabase.co/storage/v1/object/public/school-assets/logos/2d509571-3238-4c04-ac3f-6dfe20539226/1782853104298_bedp5g.jfif",
-  "verified": false,
-  "is_client": true,
-  "price_from": null,
-  "updated_at": "2026-10-15T12:42:32.01566-05:00",
-  "description": "# 🏐 Dynasty Volley Club\n\n**¡Más que un club, una familia que forma deportistas y personas!**\n\nEn **Dynasty Volley Club** nos dedicamos a la formación integral de niños, niñas, jóvenes y adultos a través del voleibol. Nuestro propósito es desarrollar deportistas con excelencia técnica, disciplina, liderazgo y valores, brindando un ambiente seguro, profesional y motivador.\n\n## ¿Qué ofrecemos a nuestros deportistas?\n\n🏐 **Entrenamientos de alto nivel**\n\n* Planificación metodológica acorde con la edad y el nivel deportivo.\n* Desarrollo técnico, táctico, físico y mental.\n* Entrenamientos dirigidos por entrenadores altamente capacitados.\n\n💪 **Preparación física especializada**\n\n* Programas orientados a mejorar fuerza, potencia, velocidad, coordinación y prevención de lesiones.\n\n🧠 **Acompañamiento integral**\n\n* Apoyo en psicología deportiva.\n* Orientación nutricional.\n* Servicio de fisioterapia para prevención, recuperación y bienestar físico.\n\n🏆 **Participación en competencias**\n\n* Torneos distritales, nacionales e internacionales.\n* Festivales deportivos y encuentros amistosos.\n* Experiencias competitivas que fortalecen el crecimiento deportivo.\n\n🎯 **Entrenamientos especializados por posición**\n\n* Armadores.\n* Líberos.\n* Puntas.\n* Centrales.\n* Opuestos.\n\n📈 **Seguimiento personalizado**\n\n* Evaluaciones periódicas.\n* Retroalimentación constante.\n* Procesos de recategorización y proyección deportiva.\n\n👨‍👩‍👧‍👦 **Formación en valores**\nPromovemos el respeto, la responsabilidad, el compromiso, el trabajo en equipo, la disciplina, la perseverancia y el liderazgo, formando excelentes personas dentro y fuera de la cancha.\n\n🏟️ **Espacios adecuados para el entrenamiento**\nContamos con escenarios deportivos que permiten desarrollar cada sesión con calidad, seguridad y comodidad para nuestros deportistas.\n\n🤝 **Ambiente familiar**\nEn Dynasty Volley Club creemos que el éxito deportivo se construye junto a las familias. Fomentamos una comunicación permanente con padres de familia y acompañamos el proceso de crecimiento de cada deportista.\n\n🌟 **Proyección deportiva**\nBrindamos oportunidades para que nuestros deportistas continúen su desarrollo competitivo y académico, preparándolos para representar al club con orgullo y alcanzar sus metas deportivas.\n\n## Nuestra misión\n\nFormar deportistas íntegros mediante procesos deportivos de excelencia, promoviendo hábitos de vida saludables, el amor por el voleibol y el desarrollo de competencias deportivas, sociales y personales.\n\n## Nuestra visión\n\nSer un club referente en Colombia por la calidad de nuestros procesos de formación, el alto rendimiento deportivo y el impacto positivo en la vida de nuestros deportistas y sus familias.\n\n**En Dynasty Volley Club no solo entrenamos jugadores... ¡formamos campeones para la vida!** 🏐💙💛\n",
-  "school_type": "academy",
   "business_hours": null,
   "cover_image_url": null
  },
@@ -1052,8 +656,16 @@
   "slug": "monsters-volley-club",
   "staff": [
    {
+    "full_name": "Iván Felipe Sossa Benítez",
+    "specialty": "Voleibol — Presidente y entrenador sede Norte"
+   },
+   {
     "full_name": "Jeffrey Mauricio Moreno",
     "specialty": "Voleibol — Metodólogo"
+   },
+   {
+    "full_name": "Julián Torres",
+    "specialty": "Voleibol — Asistente"
    },
    {
     "full_name": "Laura Gómez",
@@ -1066,6 +678,10 @@
    {
     "full_name": "Sebastian Hurtado",
     "specialty": "Voleibol"
+   },
+   {
+    "full_name": "Tatiana Díaz",
+    "specialty": "Voleibol — Asistente"
    }
   ],
   "teams": [
@@ -1076,10 +692,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "BENJAMINES MIXTO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "INFANTIL FEMENINO (NORTE)",
@@ -1088,10 +717,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "INFANTIL FEMENINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "JUVENIL FEMENINO (NORTE)",
@@ -1100,10 +742,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "JUVENIL FEMENINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "JUVENIL MASCULINO (NORTE)",
@@ -1112,22 +767,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "JUVENIL MASCULINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
-   },
-   {
-    "name": "Mayores Femenino",
-    "level": "",
-    "sport": "Voleibol",
-    "age_max": null,
-    "age_min": null,
-    "location": "",
-    "schedule": null,
-    "age_group": null,
-    "accepts_new": true,
-    "price_monthly": 145000
+    "price_monthly": 165000
    },
    {
     "name": "MAYORES FEMENINO",
@@ -1136,10 +792,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 2,
+      "end": "21:00",
+      "time": "19:00",
+      "place": "Colegio Lestonnac"
+     },
+     {
+      "day": 4,
+      "end": "21:00",
+      "time": "19:00",
+      "place": "Colegio Lestonnac"
+     },
+     {
+      "day": 0,
+      "end": "15:30",
+      "time": "13:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "MAYORES FEMENINO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "MAYORES FEMENINO (NORTE)",
@@ -1148,10 +823,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "MAYORES FEMENINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "MAYORES MASCULINO",
@@ -1160,10 +848,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 2,
+      "end": "21:00",
+      "time": "19:00",
+      "place": "Colegio Lestonnac"
+     },
+     {
+      "day": 4,
+      "end": "21:00",
+      "time": "19:00",
+      "place": "Colegio Lestonnac"
+     },
+     {
+      "day": 6,
+      "end": "17:30",
+      "time": "15:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "MAYORES MASCULINO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "MAYORES MASCULINO (NORTE)",
@@ -1172,10 +879,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "MAYORES MASCULINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "MENORES FEMENINO (NORTE)",
@@ -1184,10 +904,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "MENORES FEMENINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "MENORES MASCULINO (NORTE)",
@@ -1196,10 +929,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "MENORES MASCULINO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "MINI VOLEY MIXTO (NORTE)",
@@ -1208,10 +954,23 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 6,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza"
+     }
+    ],
     "age_group": "MINI VOLEY MIXTO (NORTE)",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 165000
    },
    {
     "name": "MIXTO MAYORES PROFUNDIZACION",
@@ -1220,10 +979,35 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 3,
+      "end": "20:00",
+      "time": "18:00",
+      "place": "Pinar"
+     },
+     {
+      "day": 6,
+      "end": "09:00",
+      "time": "07:00",
+      "place": "Parque Oxxo Pinar"
+     },
+     {
+      "day": 0,
+      "end": "09:00",
+      "time": "07:00",
+      "place": "1.er domingo del mes: Pinar"
+     },
+     {
+      "day": 0,
+      "end": "10:00",
+      "time": "08:00",
+      "place": "Colegio Bilingüe La Enseñanza; 2° a 4° domingo del mes"
+     }
+    ],
     "age_group": "MIXTO MAYORES PROFUNDIZACION",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 135000
    },
    {
     "name": "U13 MIXTO",
@@ -1232,10 +1016,37 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 1,
+      "end": "18:00",
+      "time": "16:00",
+      "group": "Solo mujeres",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 5,
+      "end": "18:00",
+      "time": "16:00",
+      "group": "Solo hombres",
+      "place": "Sede Suba"
+     },
+     {
+      "day": 6,
+      "end": "09:30",
+      "time": "07:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "09:30",
+      "time": "07:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U13 MIXTO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U15 FEMENINO COMPETENCIA",
@@ -1244,10 +1055,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 3,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 6,
+      "end": "11:30",
+      "time": "09:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "11:30",
+      "time": "09:30",
+      "place": "Pinar"
+     }
+    ],
     "age_group": "U15 FEMENINO COMPETENCIA",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U15 FEMENINO PROYECCION",
@@ -1256,10 +1086,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 1,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 6,
+      "end": "11:00",
+      "time": "09:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 0,
+      "end": "11:30",
+      "time": "09:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U15 FEMENINO PROYECCION",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U15 MASCULINO",
@@ -1268,10 +1117,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 5,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 6,
+      "end": "13:30",
+      "time": "11:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "13:30",
+      "time": "11:30",
+      "place": "Pinar"
+     }
+    ],
     "age_group": "U15 MASCULINO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U17 FEMENINO PROFUNDIZACION",
@@ -1280,10 +1148,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 5,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 6,
+      "end": "13:00",
+      "time": "11:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 0,
+      "end": "17:30",
+      "time": "15:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U17 FEMENINO PROFUNDIZACION",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U17 MASCULINO COMPETENCIA",
@@ -1292,10 +1179,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 5,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 6,
+      "end": "13:30",
+      "time": "11:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "11:30",
+      "time": "09:30",
+      "place": "Parque Pinar de Suba 2"
+     }
+    ],
     "age_group": "U17 MASCULINO COMPETENCIA",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U17 MASCULINO PROFUNDIZACIÓN",
@@ -1304,10 +1210,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 3,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 6,
+      "end": "15:30",
+      "time": "13:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "13:30",
+      "time": "11:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U17 MASCULINO PROFUNDIZACIÓN",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U19 Y U21 FEMENINO",
@@ -1316,10 +1241,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 3,
+      "end": "20:30",
+      "time": "18:30",
+      "place": "Pinar"
+     },
+     {
+      "day": 6,
+      "end": "15:00",
+      "time": "13:00",
+      "place": "Parque Pinar de Suba 2"
+     },
+     {
+      "day": 0,
+      "end": "15:30",
+      "time": "13:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U19 Y U21 FEMENINO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U19 Y U21 MASCULINO",
@@ -1328,10 +1272,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 3,
+      "end": "20:00",
+      "time": "18:00",
+      "place": "Pinar"
+     },
+     {
+      "day": 6,
+      "end": "17:30",
+      "time": "15:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "14:00",
+      "time": "12:00",
+      "place": "Pinar"
+     }
+    ],
     "age_group": "U19 Y U21 MASCULINO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    },
    {
     "name": "U9 Y U11 MIXTO",
@@ -1340,10 +1303,29 @@
     "age_max": null,
     "age_min": null,
     "location": null,
-    "schedule": null,
+    "schedule": [
+     {
+      "day": 5,
+      "end": "18:00",
+      "time": "16:00",
+      "place": "Pinar"
+     },
+     {
+      "day": 6,
+      "end": "09:30",
+      "time": "07:30",
+      "place": "Liceo Fesan"
+     },
+     {
+      "day": 0,
+      "end": "09:30",
+      "time": "07:30",
+      "place": "Liceo Fesan"
+     }
+    ],
     "age_group": "U9 Y U11 MIXTO",
     "accepts_new": true,
-    "price_monthly": 0
+    "price_monthly": 145000
    }
   ],
   "sports": [
@@ -1363,15 +1345,15 @@
     "lng": null,
     "city": "Bogotá",
     "name": "Sede Norte",
-    "address": "AV. El Polo, Cl. 201 #67-12",
+    "address": "Universidad ECCI, Campus 170 (Cl. 170 #49b-96), Bogotá",
     "is_main": false
    }
   ],
   "logo_url": "https://luebjarufsiadojhvxgi.supabase.co/storage/v1/object/public/school-assets/logos/eb3ebc77-4ea4-4992-96c8-3c8ec574578c/1787680393676_phx428.png",
   "verified": false,
   "is_client": true,
-  "price_from": 145000,
-  "updated_at": "2026-10-14T19:47:28.069182-05:00",
+  "price_from": 135000,
+  "updated_at": "2026-12-17T00:00:24.311994-05:00",
   "description": "Club Deportivo Monster’s Volley 🏐\n\nSomos un club deportivo especializado en voleibol, comprometido con la formación integral de niños, niñas, jóvenes y adultos a través del deporte.\n\nTrabajamos en el desarrollo técnico, táctico, físico y humano de nuestros deportistas, promoviendo valores como la disciplina, el respeto, el trabajo en equipo y la pasión por el voleibol.\n\nMonster’s Volley: formando deportistas, construyendo sueños. 🖤💛❤️",
   "school_type": "academy",
   "business_hours": null,
@@ -1728,7 +1710,7 @@
  {
   "city": "Bogotá",
   "name": "Campeones Tenis Club",
-  "slug": "campeones-tenis-club-dpb240",
+  "slug": "campeones-tenis-club-dpb242",
   "staff": [],
   "teams": [],
   "sports": [
@@ -1736,8 +1718,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6457,
-    "lng": -74.101,
+    "lat": 4.6669,
+    "lng": -74.1092,
     "city": null,
     "name": "Campeones Tenis Club",
     "address": null,
@@ -1786,7 +1768,7 @@
  {
   "city": "Bogotá",
   "name": "Campeones Tenis Club",
-  "slug": "campeones-tenis-club-dpb242",
+  "slug": "campeones-tenis-club-dpb240",
   "staff": [],
   "teams": [],
   "sports": [
@@ -1794,8 +1776,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6669,
-    "lng": -74.1092,
+    "lat": 4.6457,
+    "lng": -74.101,
     "city": null,
     "name": "Campeones Tenis Club",
     "address": null,
@@ -2047,35 +2029,6 @@
  {
   "city": "Bogotá",
   "name": "Club de Taekwondo Koryo",
-  "slug": "club-de-taekwondo-koryo-dpb197",
-  "staff": [],
-  "teams": [],
-  "sports": [
-   "Multideporte"
-  ],
-  "branches": [
-   {
-    "lat": 4.6785,
-    "lng": -74.0578,
-    "city": null,
-    "name": "Club de Taekwondo Koryo",
-    "address": null,
-    "is_main": true
-   }
-  ],
-  "logo_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=400&q=80",
-  "verified": true,
-  "is_client": false,
-  "price_from": null,
-  "updated_at": "2026-07-29T23:51:46.354905-05:00",
-  "description": null,
-  "school_type": "club",
-  "business_hours": null,
-  "cover_image_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1600&q=80"
- },
- {
-  "city": "Bogotá",
-  "name": "Club de Taekwondo Koryo",
   "slug": "club-de-taekwondo-koryo-dpb152",
   "staff": [],
   "teams": [],
@@ -2104,8 +2057,37 @@
  },
  {
   "city": "Bogotá",
+  "name": "Club de Taekwondo Koryo",
+  "slug": "club-de-taekwondo-koryo-dpb197",
+  "staff": [],
+  "teams": [],
+  "sports": [
+   "Multideporte"
+  ],
+  "branches": [
+   {
+    "lat": 4.6785,
+    "lng": -74.0578,
+    "city": null,
+    "name": "Club de Taekwondo Koryo",
+    "address": null,
+    "is_main": true
+   }
+  ],
+  "logo_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=400&q=80",
+  "verified": true,
+  "is_client": false,
+  "price_from": null,
+  "updated_at": "2026-07-29T23:51:46.354905-05:00",
+  "description": null,
+  "school_type": "club",
+  "business_hours": null,
+  "cover_image_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1600&q=80"
+ },
+ {
+  "city": "Bogotá",
   "name": "Club Deportivo Arroyo FC",
-  "slug": "club-deportivo-arroyo-fc-dpb159",
+  "slug": "club-deportivo-arroyo-fc-dpb155",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2113,8 +2095,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6363,
-    "lng": -74.086,
+    "lat": 4.6829,
+    "lng": -74.0952,
     "city": null,
     "name": "Club Deportivo Arroyo FC",
     "address": null,
@@ -2134,7 +2116,7 @@
  {
   "city": "Bogotá",
   "name": "Club Deportivo Arroyo FC",
-  "slug": "club-deportivo-arroyo-fc-dpb155",
+  "slug": "club-deportivo-arroyo-fc-dpb159",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2142,8 +2124,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6829,
-    "lng": -74.0952,
+    "lat": 4.6363,
+    "lng": -74.086,
     "city": null,
     "name": "Club Deportivo Arroyo FC",
     "address": null,
@@ -2221,35 +2203,6 @@
  {
   "city": "Bogotá",
   "name": "Club Deportivo Lowenfeld",
-  "slug": "club-deportivo-lowenfeld-dpb226",
-  "staff": [],
-  "teams": [],
-  "sports": [
-   "Skateboarding"
-  ],
-  "branches": [
-   {
-    "lat": 4.6381,
-    "lng": -74.104,
-    "city": null,
-    "name": "Club Deportivo Lowenfeld",
-    "address": null,
-    "is_main": true
-   }
-  ],
-  "logo_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=400&q=80",
-  "verified": true,
-  "is_client": false,
-  "price_from": null,
-  "updated_at": "2026-07-29T23:51:46.354905-05:00",
-  "description": null,
-  "school_type": "club",
-  "business_hours": null,
-  "cover_image_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1600&q=80"
- },
- {
-  "city": "Bogotá",
-  "name": "Club Deportivo Lowenfeld",
   "slug": "club-deportivo-lowenfeld-dpb228",
   "staff": [],
   "teams": [],
@@ -2275,6 +2228,35 @@
   "school_type": "club",
   "business_hours": null,
   "cover_image_url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1600&q=80"
+ },
+ {
+  "city": "Bogotá",
+  "name": "Club Deportivo Lowenfeld",
+  "slug": "club-deportivo-lowenfeld-dpb226",
+  "staff": [],
+  "teams": [],
+  "sports": [
+   "Skateboarding"
+  ],
+  "branches": [
+   {
+    "lat": 4.6381,
+    "lng": -74.104,
+    "city": null,
+    "name": "Club Deportivo Lowenfeld",
+    "address": null,
+    "is_main": true
+   }
+  ],
+  "logo_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=400&q=80",
+  "verified": true,
+  "is_client": false,
+  "price_from": null,
+  "updated_at": "2026-07-29T23:51:46.354905-05:00",
+  "description": null,
+  "school_type": "club",
+  "business_hours": null,
+  "cover_image_url": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1600&q=80"
  },
  {
   "city": "Bogotá",
@@ -2395,7 +2377,7 @@
  {
   "city": "Bogotá",
   "name": "Club Enzona",
-  "slug": "club-enzona-dpb199",
+  "slug": "club-enzona-dpb203",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2403,8 +2385,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6551,
-    "lng": -74.087,
+    "lat": 4.6265,
+    "lng": -74.1022,
     "city": null,
     "name": "Club Enzona",
     "address": null,
@@ -2424,7 +2406,7 @@
  {
   "city": "Bogotá",
   "name": "Club Enzona",
-  "slug": "club-enzona-dpb203",
+  "slug": "club-enzona-dpb199",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2432,8 +2414,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6265,
-    "lng": -74.1022,
+    "lat": 4.6551,
+    "lng": -74.087,
     "city": null,
     "name": "Club Enzona",
     "address": null,
@@ -2482,7 +2464,7 @@
  {
   "city": "Bogotá",
   "name": "Club Leyendas Voleibol",
-  "slug": "club-leyendas-voleibol-dpb217",
+  "slug": "club-leyendas-voleibol-dpb215",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2490,8 +2472,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6665,
-    "lng": -74.1044,
+    "lat": 4.6549,
+    "lng": -74.055,
     "city": null,
     "name": "Club Leyendas Voleibol",
     "address": null,
@@ -2511,7 +2493,7 @@
  {
   "city": "Bogotá",
   "name": "Club Leyendas Voleibol",
-  "slug": "club-leyendas-voleibol-dpb215",
+  "slug": "club-leyendas-voleibol-dpb217",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2519,8 +2501,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6549,
-    "lng": -74.055,
+    "lat": 4.6665,
+    "lng": -74.1044,
     "city": null,
     "name": "Club Leyendas Voleibol",
     "address": null,
@@ -2627,7 +2609,7 @@
  {
   "city": "Bogotá",
   "name": "Club Wallon",
-  "slug": "club-wallon-dpb147",
+  "slug": "club-wallon-dpb63",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2635,8 +2617,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6575,
-    "lng": -74.0582,
+    "lat": 4.6247,
+    "lng": -74.058,
     "city": null,
     "name": "Club Wallon",
     "address": null,
@@ -2685,7 +2667,7 @@
  {
   "city": "Bogotá",
   "name": "Club Wallon",
-  "slug": "club-wallon-dpb63",
+  "slug": "club-wallon-dpb147",
   "staff": [],
   "teams": [],
   "sports": [
@@ -2693,8 +2675,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6247,
-    "lng": -74.058,
+    "lat": 4.6575,
+    "lng": -74.0582,
     "city": null,
     "name": "Club Wallon",
     "address": null,
@@ -2975,43 +2957,6 @@
  {
   "city": "Bogotá",
   "name": "ESCUELA DE FORMACION DEPORTIVA AGUAS Y VELOCIDAD",
-  "slug": "escuela-de-formacion-deportiva-aguas-y-velocidad-206",
-  "staff": [],
-  "teams": [],
-  "sports": [
-   "Patinaje de carreras"
-  ],
-  "branches": [
-   {
-    "lat": null,
-    "lng": null,
-    "city": null,
-    "name": "ESCUELA DE FORMACION DEPORTIVA AGUAS Y VELOCIDAD",
-    "address": null,
-    "is_main": true
-   },
-   {
-    "lat": 4.6575,
-    "lng": -74.0676,
-    "city": "Bogotá",
-    "name": "Sede Principal",
-    "address": null,
-    "is_main": false
-   }
-  ],
-  "logo_url": "https://images.unsplash.com/photo-1591741471265-8e8db8e0d063?w=400&q=80",
-  "verified": true,
-  "is_client": false,
-  "price_from": null,
-  "updated_at": "2026-07-29T23:51:46.354905-05:00",
-  "description": null,
-  "school_type": "academy",
-  "business_hours": null,
-  "cover_image_url": "https://images.unsplash.com/photo-1591741471265-8e8db8e0d063?w=1600&q=80"
- },
- {
-  "city": "Bogotá",
-  "name": "ESCUELA DE FORMACION DEPORTIVA AGUAS Y VELOCIDAD",
   "slug": "escuela-de-formacion-deportiva-aguas-y-velocidad-587",
   "staff": [],
   "teams": [],
@@ -3045,6 +2990,43 @@
   "school_type": "academy",
   "business_hours": null,
   "cover_image_url": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=1600&q=80"
+ },
+ {
+  "city": "Bogotá",
+  "name": "ESCUELA DE FORMACION DEPORTIVA AGUAS Y VELOCIDAD",
+  "slug": "escuela-de-formacion-deportiva-aguas-y-velocidad-206",
+  "staff": [],
+  "teams": [],
+  "sports": [
+   "Patinaje de carreras"
+  ],
+  "branches": [
+   {
+    "lat": null,
+    "lng": null,
+    "city": null,
+    "name": "ESCUELA DE FORMACION DEPORTIVA AGUAS Y VELOCIDAD",
+    "address": null,
+    "is_main": true
+   },
+   {
+    "lat": 4.6575,
+    "lng": -74.0676,
+    "city": "Bogotá",
+    "name": "Sede Principal",
+    "address": null,
+    "is_main": false
+   }
+  ],
+  "logo_url": "https://images.unsplash.com/photo-1591741471265-8e8db8e0d063?w=400&q=80",
+  "verified": true,
+  "is_client": false,
+  "price_from": null,
+  "updated_at": "2026-07-29T23:51:46.354905-05:00",
+  "description": null,
+  "school_type": "academy",
+  "business_hours": null,
+  "cover_image_url": "https://images.unsplash.com/photo-1591741471265-8e8db8e0d063?w=1600&q=80"
  },
  {
   "city": "Bogotá",
@@ -9480,7 +9462,7 @@
  {
   "city": "Bogotá",
   "name": "Polideportivo Castilla- Bogota",
-  "slug": "polideportivo-castilla--bogota-dpb1311",
+  "slug": "polideportivo-castilla--bogota-dpb1307",
   "staff": [],
   "teams": [],
   "sports": [
@@ -9488,8 +9470,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6621,
-    "lng": -74.0634,
+    "lat": 4.6525,
+    "lng": -74.0758,
     "city": null,
     "name": "Polideportivo Castilla- Bogota",
     "address": null,
@@ -9509,7 +9491,7 @@
  {
   "city": "Bogotá",
   "name": "Polideportivo Castilla- Bogota",
-  "slug": "polideportivo-castilla--bogota-dpb1307",
+  "slug": "polideportivo-castilla--bogota-dpb1311",
   "staff": [],
   "teams": [],
   "sports": [
@@ -9517,8 +9499,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6525,
-    "lng": -74.0758,
+    "lat": 4.6621,
+    "lng": -74.0634,
     "city": null,
     "name": "Polideportivo Castilla- Bogota",
     "address": null,
@@ -10321,7 +10303,7 @@
  {
   "city": "Bogotá",
   "name": "Taekwondo Jung Do Kwan",
-  "slug": "taekwondo-jung-do-kwan-dpb704",
+  "slug": "taekwondo-jung-do-kwan-dpb695",
   "staff": [],
   "teams": [],
   "sports": [
@@ -10329,8 +10311,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6295,
-    "lng": -74.1048,
+    "lat": 4.6269,
+    "lng": -74.1134,
     "city": null,
     "name": "Taekwondo Jung Do Kwan",
     "address": null,
@@ -10350,7 +10332,7 @@
  {
   "city": "Bogotá",
   "name": "Taekwondo Jung Do Kwan",
-  "slug": "taekwondo-jung-do-kwan-dpb695",
+  "slug": "taekwondo-jung-do-kwan-dpb704",
   "staff": [],
   "teams": [],
   "sports": [
@@ -10358,8 +10340,8 @@
   ],
   "branches": [
    {
-    "lat": 4.6269,
-    "lng": -74.1134,
+    "lat": 4.6295,
+    "lng": -74.1048,
     "city": null,
     "name": "Taekwondo Jung Do Kwan",
     "address": null,
