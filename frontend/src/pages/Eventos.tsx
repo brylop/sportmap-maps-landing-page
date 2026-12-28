@@ -116,7 +116,7 @@ export default function Eventos() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO 
-        title="Organiza Eventos Deportivos Sin Caos | SportMaps"
+        title="Organiza Eventos Deportivos Sin Caos"
         description="Torneos para escuelas con el adicional Torneos: inscripción por enlace, cobro con comprobante, fixture de liga o copa y tabla pública. Organizadores independientes: lista de espera y piloto gratis de un mes."
         url="https://sportmaps.co/eventos"
         canonical="https://sportmaps.co/eventos"

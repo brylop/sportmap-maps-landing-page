@@ -146,8 +146,8 @@ export function MapHeroSection({ onScrollToFeatures }: MapHeroSectionProps) {
               🗺️ El <span className="text-sport-primary">Mapa Vivo</span> del Deporte en Colombia
             </h1>
             <p className="text-xs text-sport-text-muted mt-1">
-108:               {mapStats.cities} ciudades • {mapStats.academies} academias • {mapStats.events} eventos • {mapStats.routes} rutas
-109:             </p>
+              {mapStats.cities} ciudades • {mapStats.academies} academias • {mapStats.events} eventos • {mapStats.routes} rutas
+            </p>
           </div>
 
           {/* Search Row */}

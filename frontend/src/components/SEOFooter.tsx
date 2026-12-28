@@ -162,9 +162,9 @@ export function SEOFooter() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             {/* Contact Info */}
             <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-sport-text-muted">
-              <a href="mailto:spoortmaps@gmail.com" className="flex items-center gap-2 hover:text-sport-primary transition-colors">
+              <a href="mailto:contacto@sportmaps.co" className="flex items-center gap-2 hover:text-sport-primary transition-colors">
                 <Mail className="w-4 h-4" />
-                spoortmaps@gmail.com
+                contacto@sportmaps.co
               </a>
               <a href={salesWhatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-sport-primary transition-colors">
                 <MessageCircle className="w-4 h-4" />

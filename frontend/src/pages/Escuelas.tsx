@@ -21,7 +21,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { TechBackground } from "@/components/TechBackground";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { SEO } from "@/components/SEO";
 import { SportMapsFooter } from "@/components/SportMapsFooter";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -29,6 +29,8 @@ import { DemoRequestModal } from "@/components/modals/DemoRequestModal";
 import { motion } from "framer-motion";
 import { RolePricingSection, rolePricingConfigs } from "@/components/common/cards";
 import { BlackFridayPromo } from "@/components/promo/BlackFriday";
+import { APP_SIGNUP_URL } from "@/config/appUrls";
+import { trackCta } from "@/lib/track";
 
 const painPoints = [
   {
@@ -92,38 +94,27 @@ const features = [
   }
 ];
 
-const testimonials = [
-  {
-    name: "Carlos Méndez",
-    role: "Director, Academia Fútbol Elite",
-    quote: "Pasamos de cobrar en efectivo a tener todo automatizado. Redujimos la cartera morosa en un 60%.",
-    rating: 5
-  },
-  {
-    name: "María Fernanda López",
-    role: "Fundadora, Escuela de Natación Delfines",
-    quote: "La app para padres cambió todo. Ahora los papás ven el progreso de sus hijos y pagan a tiempo.",
-    rating: 5
-  },
-  {
-    name: "Andrés Rodríguez",
-    role: "Gerente, Club Deportivo Santa Fe",
-    quote: "Gestionamos 500+ estudiantes sin aumentar personal administrativo. El ROI fue inmediato.",
-    rating: 5
-  }
-];
-
 
 export default function Escuelas() {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const navigate = useNavigate();
   const openModal = () => setIsModalOpen(true);
+  // El plan gratis va al registro; los pagos, a /planes (antes todo abría el formulario de demo).
+  const handlePlanCTA = (planName: string) => {
+    if (/free/i.test(planName)) {
+      trackCta("escuelas_planes", "registro");
+      window.location.href = APP_SIGNUP_URL;
+    } else {
+      navigate("/planes");
+    }
+  };
   const closeModal = () => setIsModalOpen(false);
 
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO 
         title="Gestión para Academias Deportivas | SportMaps"
-        description="Software de gestión integral para escuelas y academias deportivas. Automatiza cobros, gestiona estudiantes, comunícate con padres. Prueba gratis 14 días."
+        description="Software de gestión integral para escuelas y academias deportivas. Automatiza cobros, gestiona estudiantes, comunícate con padres. Gratis hasta 20 alumnos, sin tarjeta."
         url="https://sportmaps.co/escuelas"
         canonical="https://sportmaps.co/escuelas"
         keywords="software academias deportivas, gestión escuelas deportivas, cobros automáticos academias, app padres deportes, administración deportiva Colombia"
@@ -164,7 +155,7 @@ export default function Escuelas() {
             >
               <Badge className="mb-4 bg-sport-primary/10 text-sport-primary border-sport-primary/30">
                 <Zap className="w-3 h-3 mr-1" />
-                +500 academias ya digitalizadas
+                Gratis hasta 20 alumnos · sin tarjeta
               </Badge>
               
               <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
@@ -191,17 +182,17 @@ export default function Escuelas() {
                 <Button 
                   size="lg" 
                   variant="outline"
-                  onClick={openModal}
+                  onClick={() => { trackCta("escuelas_hero", "registro"); window.location.href = APP_SIGNUP_URL; }}
                   className="border-sport-primary text-sport-primary hover:bg-sport-primary hover:text-white px-8 py-6 text-lg rounded-full"
                 >
                   <Clock className="w-5 h-5 mr-2" />
-                  Probar Gratis 14 días
+                  Empieza gratis
                 </Button>
               </div>
 
               <p className="text-sm text-sport-text-secondary mt-4 flex items-center justify-center gap-2">
                 <Shield className="w-4 h-4" />
-                Sin tarjeta de crédito • Configuración en 5 minutos
+                Sin tarjeta de crédito • Gratis hasta 20 alumnos
               </p>
             </motion.div>
           </div>
@@ -251,10 +242,10 @@ export default function Escuelas() {
         <section className="py-12 md:py-16 container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {[
-              { label: "Reducción de cartera morosa", value: "60%", icon: TrendingUp },
-              { label: "Tiempo ahorrado en admin", value: "15h/sem", icon: Clock },
-              { label: "Aumento en retención", value: "+40%", icon: Users },
-              { label: "Satisfacción de padres", value: "98%", icon: Star }
+              { label: "Deportistas activos", value: "502", icon: Users },
+              { label: "En mensualidades gestionadas", value: "$117,6 M", icon: CreditCard },
+              { label: "Comprobantes leídos por la IA", value: "455", icon: MessageSquare },
+              { label: "Facturas aceptadas por la DIAN", value: "334", icon: CheckCircle2 }
             ].map((stat, index) => (
               <motion.div
                 key={index}
@@ -270,6 +261,9 @@ export default function Escuelas() {
               </motion.div>
             ))}
           </div>
+          <p className="text-center text-xs text-sport-text-secondary mt-4">
+            Dynasty Volley Club (Bogotá, voleibol). Datos de la plataforma con corte al 14 de octubre de 2026, publicados con permiso del club.
+          </p>
         </section>
 
         {/* Features Grid */}
@@ -310,46 +304,10 @@ export default function Escuelas() {
           </div>
         </section>
 
-        {/* Testimonials */}
-        <section className="py-12 md:py-16 container mx-auto px-4">
-          <div className="text-center mb-10">
-            <h3 className="text-2xl md:text-3xl font-bold mb-4">
-              Lo que dicen nuestros clientes
-            </h3>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map((testimonial, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-              >
-                <Card className="h-full border-sport-border bg-sport-card">
-                  <CardContent className="p-6">
-                    <div className="flex gap-1 mb-4">
-                      {[...Array(testimonial.rating)].map((_, i) => (
-                        <Star key={i} className="w-5 h-5 fill-sport-warning text-sport-warning" />
-                      ))}
-                    </div>
-                    <p className="text-foreground mb-4 italic">"{testimonial.quote}"</p>
-                    <div>
-                      <p className="font-semibold text-foreground">{testimonial.name}</p>
-                      <p className="text-sm text-sport-text-secondary">{testimonial.role}</p>
-                    </div>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            ))}
-          </div>
-        </section>
-
         {/* Pricing Section */}
         <RolePricingSection 
           config={rolePricingConfigs.escuelas} 
-          onCTA={openModal} 
+          onCTA={handlePlanCTA}
         />
 
         {/* Final CTA Section */}
@@ -359,7 +317,7 @@ export default function Escuelas() {
               ¿Listo para transformar tu academia?
             </h3>
             <p className="text-sport-text-secondary mb-8 max-w-xl mx-auto">
-              Únete a +500 academias que ya automatizaron su gestión y aumentaron sus ingresos con SportMaps
+              Empieza gratis hasta 20 alumnos, sin tarjeta. Mapi lee los comprobantes y tú solo apruebas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 

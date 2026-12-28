@@ -148,7 +148,7 @@ export default function Organizadores() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="Torneos para Escuelas y Organizadores | SportMaps"
+        title="Torneos para Escuelas y Organizadores"
         description="Torneos de escuela: inscripción de escuelas por enlace, categorías y precios, cobro con comprobante, fixture de liga o copa, goleadores y tabla pública. Organizadores independientes: lista de espera y piloto gratis de un mes."
         url="https://sportmaps.co/organizadores"
         canonical="https://sportmaps.co/organizadores"

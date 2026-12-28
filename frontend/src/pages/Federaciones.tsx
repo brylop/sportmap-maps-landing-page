@@ -52,7 +52,7 @@ const Federaciones = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Federaciones y Ligas | SportMaps - Piloto para ligas 2027"
+        title="Federaciones y Ligas: piloto 2027"
         description="Piloto para ligas 2027, un mes gratis: inscripción de escuelas por enlace, categorías y precios, cobro con comprobante, fixture de liga o copa, goleadores y tabla pública."
         keywords="ligas deportivas, federaciones deportivas, gestión de torneos, fixture liga copa, tabla de posiciones"
         url="https://sportmaps.co/federaciones"

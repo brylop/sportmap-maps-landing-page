@@ -92,6 +92,23 @@ function resolveBffUrl(): string {
 // Hook
 // ============================================================
 
+/**
+ * `?return=` viene de la URL: solo se acepta volver a nuestros dominios (https
+ * y *.sportmaps.co). Antes cualquier valor llegaba a window.location.href
+ * (open redirect: /planes?return=https://sitio-malo o javascript:).
+ * localhost solo se admite al desarrollar.
+ */
+function isSafeReturnUrl(raw: string): boolean {
+    try {
+        const u = new URL(raw);
+        const host = u.hostname;
+        if (u.protocol === 'https:' && (host === 'sportmaps.co' || host.endsWith('.sportmaps.co'))) return true;
+        return import.meta.env.DEV && host === 'localhost';
+    } catch {
+        return false;
+    }
+}
+
 export function useUpgradeContext() {
     const [searchParams] = useSearchParams();
     const [session, setSession] = useState<{
@@ -274,7 +291,7 @@ export function useUpgradeContext() {
 
     // ── 4. URL de retorno al admin app ────────────────────────────
     const goBackToApp = useCallback(() => {
-        if (deepLink.returnTo) {
+        if (deepLink.returnTo && isSafeReturnUrl(deepLink.returnTo)) {
             window.location.href = deepLink.returnTo;
         } else {
             const appUrl =

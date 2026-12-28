@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useToast } from "@/hooks/use-toast";
+import { Helmet } from "react-helmet-async";
 
 export default function Auth() {
   const [email, setEmail] = useState("");
@@ -94,6 +95,7 @@ export default function Auth() {
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-background p-4">
+      <Helmet><meta name="robots" content="noindex, nofollow" /></Helmet>
       <Card className="w-full max-w-md">
         <CardHeader>
           <CardTitle>Admin Access</CardTitle>

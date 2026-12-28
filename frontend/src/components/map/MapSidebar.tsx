@@ -235,24 +235,28 @@ export function MapSidebar({ selectedLocation, selectedRoute, onClose, onRegiste
                       <Ticket className="w-4 h-4 mr-2" />
                       Inscribirse al Evento
                     </Button>
-                    <Button 
-                      variant="outline" 
-                      className="w-full border-rose-300 text-rose-600 hover:bg-rose-50 dark:border-rose-700 dark:text-rose-400 dark:hover:bg-rose-900/20"
-                      onClick={() => window.open(`tel:${selectedLocation.phone}`, '_blank')}
-                    >
-                      <Phone className="w-4 h-4 mr-2" />
-                      Más Información
-                    </Button>
+                    {selectedLocation.phone && (
+                      <Button 
+                        variant="outline" 
+                        className="w-full border-rose-300 text-rose-600 hover:bg-rose-50 dark:border-rose-700 dark:text-rose-400 dark:hover:bg-rose-900/20"
+                        onClick={() => window.open(`tel:${selectedLocation.phone}`, '_blank')}
+                      >
+                        <Phone className="w-4 h-4 mr-2" />
+                        Más Información
+                      </Button>
+                    )}
                   </>
                 ) : (
                   <>
-                    <Button 
-                      className="w-full bg-sport-primary hover:bg-sport-primary/90"
-                      onClick={() => window.open(`tel:${selectedLocation.phone}`, '_blank')}
-                    >
-                      <Phone className="w-4 h-4 mr-2" />
-                      Contactar
-                    </Button>
+                    {selectedLocation.phone && (
+                      <Button 
+                        className="w-full bg-sport-primary hover:bg-sport-primary/90"
+                        onClick={() => window.open(`tel:${selectedLocation.phone}`, '_blank')}
+                      >
+                        <Phone className="w-4 h-4 mr-2" />
+                        Contactar
+                      </Button>
+                    )}
                     <Button 
                       variant="outline" 
                       className="w-full border-sport-primary text-sport-primary hover:bg-sport-primary/10"

@@ -9,6 +9,7 @@ import {
   Globe, Rocket, Award, ArrowRight
 } from "lucide-react";
 import { motion } from "framer-motion";
+import { salesWhatsappLink } from "@/lib/whatsappFallback";
 
 const SobreNosotros = () => {
   const values = [
@@ -221,12 +222,16 @@ const SobreNosotros = () => {
             Únete a la revolución tecnológica del deporte latinoamericano.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-sport-primary hover:bg-sport-primary/90">
-              Trabaja con Nosotros
-              <ArrowRight className="ml-2 w-4 h-4" />
+            <Button asChild size="lg" className="bg-sport-primary hover:bg-sport-primary/90">
+              <a href="mailto:contacto@sportmaps.co?subject=Quiero%20trabajar%20con%20SportMaps">
+                Trabaja con Nosotros
+                <ArrowRight className="ml-2 w-4 h-4" />
+              </a>
             </Button>
-            <Button size="lg" variant="outline">
-              Contáctanos
+            <Button asChild size="lg" variant="outline">
+              <a href={salesWhatsappLink("Hola, quiero conocer más sobre SportMaps")} target="_blank" rel="noopener noreferrer">
+                Contáctanos
+              </a>
             </Button>
           </div>
         </div>

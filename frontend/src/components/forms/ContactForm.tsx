@@ -301,7 +301,7 @@ export function ContactForm({ onClose }: ContactFormProps) {
       <div className="mt-8 p-4 bg-sport-surface rounded-lg border border-sport-border">
         <h3 className="font-semibold text-sport-text-primary mb-2">Otras formas de contacto</h3>
         <div className="space-y-2 text-sm text-sport-text-muted">
-          <p>📧 Email: <a href="mailto:spoortmaps@gmail.com" className="hover:text-sport-primary">spoortmaps@gmail.com</a></p>
+          <p>📧 Email: <a href="mailto:contacto@sportmaps.co" className="hover:text-sport-primary">contacto@sportmaps.co</a></p>
           <p>📱 WhatsApp: <a href={salesWhatsappLink()} target="_blank" rel="noopener noreferrer" className="hover:text-sport-primary">{SALES_PHONE_DISPLAY}</a></p>
           <p>🌐 Síguenos: <a href="https://www.instagram.com/sportmaps_app/" target="_blank" rel="noopener noreferrer" className="hover:text-sport-primary">Instagram</a> · <a href="https://x.com/spoort_maps" target="_blank" rel="noopener noreferrer" className="hover:text-sport-primary">X</a> · <a href="https://www.facebook.com/profile.php?id=61583784419106" target="_blank" rel="noopener noreferrer" className="hover:text-sport-primary">Facebook</a></p>
         </div>

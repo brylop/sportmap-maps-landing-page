@@ -279,7 +279,7 @@ export default function Canchas() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <SEO
-        title="SportMaps Canchas: reserva y cobro de canchas por WhatsApp | SportMaps"
+        title="Canchas: reserva y cobro por WhatsApp"
         description="Tu cancha se reserva y se cobra sola por WhatsApp. Sin comisiones, sin dobles reservas, sin cuaderno. Lanzamiento en noviembre 2026: los primeros 50 clubes tienen 3 meses de Canchas Pro gratis."
         url={`${SITE_URL}/canchas`}
         canonical={`${SITE_URL}/canchas`}

@@ -72,7 +72,7 @@ export function SportMapsFooter() {
               </li>
               <li>
                 <Link to="/canchas" className="text-muted-foreground hover:text-sport-primary transition-colors">
-                  Reserva de Canchas (nov 2026)
+                  Reserva de Canchas
                 </Link>
               </li>
               <li>
