@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { ChevronDown } from 'lucide-react';
+import { track } from '@/lib/track';
 
 /**
  * FAQ del home. Las respuestas salen de /que-es-sportmaps (ya revisadas) y de
@@ -68,6 +69,7 @@ export function HomeFAQSection() {
             <details
               key={f.q}
               className="group rounded-xl border border-sport-border bg-sport-card px-5 py-4 open:border-sport-primary/40"
+              onToggle={(e) => { if ((e.currentTarget as HTMLDetailsElement).open) track('faq_open', { pregunta: f.q }); }}
             >
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-foreground">
                 {f.q}

@@ -25,8 +25,6 @@ export function useAnalytics() {
 
   // Track pricing plan CTA clicks
   const trackPlanClick = (data: PricingEventData) => {
-    console.log('[Analytics] Plan click:', data);
-    
     if (isGtagAvailable()) {
       window.gtag!('event', 'select_plan', {
         event_category: 'pricing',
@@ -49,8 +47,6 @@ export function useAnalytics() {
 
   // Track billing toggle switches
   const trackBillingToggle = (data: ToggleEventData) => {
-    console.log('[Analytics] Billing toggle:', data);
-    
     if (isGtagAvailable()) {
       window.gtag!('event', 'toggle_billing', {
         event_category: 'pricing',
@@ -71,8 +67,6 @@ export function useAnalytics() {
 
   // Track pricing section view
   const trackPricingView = (role: string) => {
-    console.log('[Analytics] Pricing section view:', role);
-    
     if (isGtagAvailable()) {
       window.gtag!('event', 'view_pricing', {
         event_category: 'pricing',
@@ -91,8 +85,6 @@ export function useAnalytics() {
 
   // Generic event tracking
   const trackEvent = (eventName: string, params?: Record<string, unknown>) => {
-    console.log(`[Analytics] ${eventName}:`, params);
-    
     if (isGtagAvailable()) {
       window.gtag!('event', eventName, params);
     }

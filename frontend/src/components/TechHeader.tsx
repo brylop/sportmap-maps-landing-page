@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
 import { ContactModal } from "./modals/ContactModal";
 import { APP_SIGNUP_URL } from "@/config/appUrls";
+import { trackCta } from "@/lib/track";
 import { Menu, X, Zap, MessageSquare, CreditCard, Users, Store } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BlackFridayBar, useBarraBF } from "./promo/BlackFriday";
@@ -67,6 +68,7 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
     // El botón dice "Empezar Gratis": va al registro, igual que el hero. Antes
     // abría el modal de "Agenda tu Demo". La demo sigue en el CTA final del home.
     setIsMobileMenuOpen(false);
+    trackCta("header", "registro");
     window.location.href = APP_SIGNUP_URL;
   };
 
@@ -136,7 +138,7 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
                 className="hidden sm:flex bg-gradient-to-r from-sport-primary to-sport-accent hover:shadow-glow-accent text-white px-6 py-2 rounded-full font-bold transition-all duration-300 hover:scale-105"
               >
                 <Zap className="w-4 h-4 mr-2" />
-                Empezar Gratis
+                Empieza gratis
               </Button>
 
               {/* Mobile Toggle */}
@@ -188,7 +190,7 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
                 ))}
                 <div className="pt-2 border-t border-sport-primary/20 space-y-3">
                   <Button onClick={handleStartFree} className="w-full bg-gradient-to-r from-sport-primary to-sport-accent text-white font-bold">
-                    Empezar Gratis
+                    Empieza gratis
                   </Button>
                   <Button onClick={() => setIsContactModalOpen(true)} variant="ghost" className="w-full">
                     Contactar Soporte

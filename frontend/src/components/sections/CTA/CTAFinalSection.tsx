@@ -4,6 +4,7 @@ import { Rocket, CalendarCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { DemoRequestModal } from '@/components/modals/DemoRequestModal';
 import { APP_SIGNUP_URL } from '@/config/appUrls';
+import { trackCta } from '@/lib/track';
 
 interface CTAFinalSectionProps {
   /** Opcionales: por defecto "Empieza gratis" va al registro y la demo abre el modal. */
@@ -15,10 +16,12 @@ export function CTAFinalSection({ onStartClick, onDemoClick }: CTAFinalSectionPr
   const [demoOpen, setDemoOpen] = useState(false);
 
   const handleStart = () => {
+    trackCta('cta_final', 'registro');
     if (onStartClick) return onStartClick();
     window.location.href = APP_SIGNUP_URL;
   };
   const handleDemo = () => {
+    trackCta('cta_final', 'demo');
     if (onDemoClick) return onDemoClick();
     setDemoOpen(true);
   };

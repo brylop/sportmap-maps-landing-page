@@ -9,7 +9,7 @@ import { SportMapsFooter } from "@/components/SportMapsFooter";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { SEO } from "@/components/SEO";
 import { TestimonialsSection } from "@/components/sections/Testimonials";
-import { SponsorshipsSection, ReplacesSection, HomeFAQSection } from "@/components/sections/ValueProp";
+import { SponsorshipsSection, ReplacesSection, HomeFAQSection, RoleGridSection } from "@/components/sections/ValueProp";
 import { CTAFinalSection } from "@/components/sections/CTA";
 import { BlackFridayPromo } from "@/components/promo/BlackFriday";
 
@@ -71,6 +71,9 @@ export default function Index() {
         <AnimatedSection direction="up" delay={0.1}>
           <ReplacesSection />
         </AnimatedSection>
+
+        {/* Para quien no es escuela: el selector de roles ya no compite con el hero */}
+        <RoleGridSection />
 
         {/* Interactive Map Section */}
         <div ref={mapRef} id="mapa">
