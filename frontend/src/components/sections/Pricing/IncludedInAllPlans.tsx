@@ -17,7 +17,7 @@ const ITEMS = [
   {
     icon: CreditCard,
     title: "Wompi + Mercado Pago",
-    body: "PSE, Nequi, tarjetas y billetera. La plata llega directo a tu cuenta; no cobramos comisión por la integración.",
+    body: "Pasarela de pagos lista: PSE, Nequi, tarjetas y billetera. La plata llega directo a tu cuenta; no cobramos comisión por la integración.",
     roles: "all",
   },
   {
@@ -35,7 +35,7 @@ const ITEMS = [
   {
     icon: Globe,
     title: "Tu página web",
-    body: "Página pública de tu escuela con 4 diseños y botón de inscripción. ¿Tienes dominio propio? Te ayudamos a conectarlo.",
+    body: "Página pública de tu escuela con 4 diseños y botón de inscripción. El dominio propio es del plan Enterprise.",
     roles: "escuelas",
   },
   {

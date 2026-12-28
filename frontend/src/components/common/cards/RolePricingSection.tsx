@@ -155,7 +155,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
     freeStart: {
       title: 'Empieza gratis con Free Start',
       description:
-        'Hasta 20 alumnos, cobros en línea con Wompi y Mercado Pago, y WhatsApp IA incluidos. Sin tarjeta de crédito.',
+        'Hasta 20 alumnos, página web de tu escuela, cobros en línea con Wompi y Mercado Pago, y WhatsApp IA incluidos. Sin tarjeta de crédito.',
       ctaText: 'Crear cuenta gratis',
     },
     plans: [
@@ -167,6 +167,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
           'Hasta 50 alumnos',
           'Gestión de equipos y asistencia',
           'Pagos en línea: Wompi + Mercado Pago incluidos',
+          'Página web de tu escuela con inscripción en línea',
           'App para padres (consulta básica)',
           'Reportes financieros esenciales',
           'Soporte por WhatsApp',
@@ -182,6 +183,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
           'Hasta 120 alumnos',
           'Todo lo de Start',
           'Pagos en línea: Wompi + Mercado Pago incluidos',
+          'Página web de tu escuela con inscripción en línea',
           'Asistencia con QR + reportes',
           'Historial médico y roles secundarios',
           'Marketplace y certificados',
@@ -202,6 +204,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
           'Portal interactivo para padres',
           'WhatsApp IA: cobranza + recordatorios',
           'Pagos en línea: Wompi + Mercado Pago incluidos',
+          'Página web de tu escuela con inscripción en línea',
           'Control de ingresos y egresos',
           'Reportes financieros y operativos',
           'Soporte prioritario',
@@ -219,6 +222,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
         benefits: [
           'Hasta 800 alumnos',
           'Pagos en línea: Wompi + Mercado Pago incluidos',
+          'Página web de tu escuela con inscripción en línea',
           'Multi-sede + roles avanzados',
           'WhatsApp IA a gran escala',
           'API e integraciones',
