@@ -216,8 +216,8 @@ export function InteractiveFeatures({ onPricingClick, selectedClient, setSelecte
                       <div className="flex items-center gap-2 px-4 py-2 bg-muted/50 rounded-full border border-border">
                         <span className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
                         <span className="text-xs font-bold text-muted-foreground uppercase tracking-wider">
-                          {/* Cifra real de la plataforma (corte 14 oct 2026). */}
-                          {selectedClient === 'escuelas' ? 'Más de 1.100 deportistas activos' : 'Gratis para empezar'}
+                          {/* Total de la plataforma (1.111 al 14 oct 2026; Dynasty solo tiene 502). Con fecha: la cifra envejece. */}
+                          {selectedClient === 'escuelas' ? 'Más de 1.100 deportistas activos · oct 2026' : 'Gratis para empezar'}
                         </span>
                       </div>
                     </div>
@@ -270,7 +270,10 @@ export function InteractiveFeatures({ onPricingClick, selectedClient, setSelecte
                         </div>
 
                         <div className="p-3 bg-sport-primary/10 rounded-xl border border-sport-primary/20 text-[11px] text-sport-primary font-medium italic">
-                          "La mejor herramienta para profesionalizar mi {selectedClient === 'escuelas' ? 'academia' : 'gestión'}."
+                          {/* Antes aquí había una cita inventada: se quitaron los testimonios falsos y esta se coló. */}
+                          {selectedClient === 'escuelas'
+                            ? 'La IA lee el comprobante; tú solo apruebas.'
+                            : 'Empieza gratis, sin tarjeta.'}
                         </div>
                       </div>
                     </div>

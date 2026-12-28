@@ -3,7 +3,7 @@ import { useNavigate, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "./ThemeToggle";
 import { ContactModal } from "./modals/ContactModal";
-import { DemoRequestModal } from "./modals/DemoRequestModal";
+import { APP_SIGNUP_URL } from "@/config/appUrls";
 import { Menu, X, Zap, MessageSquare, CreditCard, Users, Store } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BlackFridayBar, useBarraBF } from "./promo/BlackFriday";
@@ -17,7 +17,6 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
-  const [isDemoModalOpen, setIsDemoModalOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
   const barraBF = useBarraBF();
@@ -65,8 +64,10 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
   };
 
   const handleStartFree = () => {
+    // El botón dice "Empezar Gratis": va al registro, igual que el hero. Antes
+    // abría el modal de "Agenda tu Demo". La demo sigue en el CTA final del home.
     setIsMobileMenuOpen(false);
-    setIsDemoModalOpen(true);
+    window.location.href = APP_SIGNUP_URL;
   };
 
   return (
@@ -202,12 +203,6 @@ export function TechHeader({ onSectionClick, activeSection = "" }: TechHeaderPro
       <ContactModal
         isOpen={isContactModalOpen}
         onClose={() => setIsContactModalOpen(false)}
-      />
-
-      <DemoRequestModal
-        isOpen={isDemoModalOpen}
-        onClose={() => setIsDemoModalOpen(false)}
-        source="header_empezar_gratis"
       />
     </>
   );

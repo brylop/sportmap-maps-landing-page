@@ -22,7 +22,7 @@ interface SegmentedHeroProps {
   onScrollToMap: () => void;
 }
 
-const APP_SIGNUP_URL = "https://app.sportmaps.co/login";
+import { APP_SIGNUP_URL } from "@/config/appUrls";
 
 const roles = [
   {

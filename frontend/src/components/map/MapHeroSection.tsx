@@ -195,7 +195,8 @@ export function MapHeroSection({ onScrollToFeatures }: MapHeroSectionProps) {
             className="overflow-hidden"
           >
             <div className="flex flex-wrap gap-2 mt-3 pt-3 border-t border-sport-border/50">
-              {filterOptions.map((filter) => {
+              {/* Sin chips en 0: "Instalaciones 0" le resta credibilidad al mapa. */}
+              {filterOptions.filter((f) => f.count > 0).map((filter) => {
                 const isActive = selectedFilters.includes(filter.id);
                 return (
                   <button
