@@ -7,8 +7,8 @@ const EQUIPO = {
 
 const CTA = {
   type: "cta" as const,
-  title: "Organiza tu escuela sin hojas de cálculo",
-  description: "Cobros, asistencia y comunicación con las familias. Gratis hasta 20 alumnos, sin tarjeta.",
+  title: "Planifica, cobra y controla tu escuela en un solo lugar",
+  description: "Planifica microciclos y mesociclos, registra la carga de cada sesión, controla la asistencia y cobra a las familias. Gratis hasta 20 alumnos, sin tarjeta.",
   href: "/escuelas",
   label: "Conoce SportMaps para escuelas",
 };
