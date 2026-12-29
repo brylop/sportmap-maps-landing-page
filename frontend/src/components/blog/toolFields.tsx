@@ -105,16 +105,16 @@ export function TimeField({
   );
 }
 
-export function SelectField<T extends string>({
+export function SelectField({
   label,
   value,
   onChange,
   options,
 }: {
   label: string;
-  value: T;
-  onChange: (v: T) => void;
-  options: { value: T; label: string }[];
+  value: string;
+  onChange: (v: string) => void;
+  options: { value: string; label: string }[];
 }) {
   const id = useId();
   return (
@@ -125,7 +125,7 @@ export function SelectField<T extends string>({
       <select
         id={id}
         value={value}
-        onChange={(e) => onChange(e.target.value as T)}
+        onChange={(e) => onChange(e.target.value)}
         className="w-full rounded-lg border border-border bg-background px-3 py-2 text-base"
       >
         {options.map((o) => (

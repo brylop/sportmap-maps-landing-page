@@ -55,7 +55,7 @@ export function PlanificadorMesociclo() {
   return (
     <div className="grid gap-6 md:grid-cols-[1fr_1.6fr]">
       <div className="space-y-4">
-        <SelectField<Fase> label="Objetivo del mesociclo" value={fase} onChange={setFase} options={(Object.keys(FASES) as Fase[]).map((k) => ({ value: k, label: FASES[k].label }))} />
+        <SelectField label="Objetivo del mesociclo" value={fase} onChange={(v) => setFase(v as Fase)} options={(Object.keys(FASES) as Fase[]).map((k) => ({ value: k, label: FASES[k].label }))} />
         <NumberField label="Semanas (3 a 6)" value={semanas} onChange={setSemanas} />
         <NumberField label="Sesiones por semana" value={sesiones} onChange={setSesiones} />
         <NumberField label="Minutos por sesión" value={minutos} onChange={setMinutos} suffix="min" />
@@ -403,7 +403,7 @@ export function ProgresoMedidas() {
       <div className="space-y-4">
         <NumberField label="Medida anterior" value={antes} onChange={setAntes} hint="Ejemplo: salto vertical en cm, o tiempo en segundos." />
         <NumberField label="Medida actual" value={despues} onChange={setDespues} />
-        <SelectField<"mayor" | "menor"> label="¿Qué es mejor?" value={mejor} onChange={setMejor} options={[{ value: "mayor", label: "Un número mayor (saltos, repeticiones)" }, { value: "menor", label: "Un número menor (tiempos)" }]} />
+        <SelectField label="¿Qué es mejor?" value={mejor} onChange={(v) => setMejor(v as "mayor" | "menor")} options={[{ value: "mayor", label: "Un número mayor (saltos, repeticiones)" }, { value: "menor", label: "Un número menor (tiempos)" }]} />
       </div>
       <div className="space-y-3">
         <Box>
