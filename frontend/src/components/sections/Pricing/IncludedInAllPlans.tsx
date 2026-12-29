@@ -1,4 +1,4 @@
-import { MessageCircle, CreditCard, FileText, Users, Globe, PenTool } from "lucide-react";
+import { MessageCircle, CreditCard, FileText, Users, Globe, PenTool, ClipboardList } from "lucide-react";
 
 /**
  * Lo que viene incluido en TODOS los planes (decisión 2026-10-14), también en
@@ -41,7 +41,13 @@ const ITEMS = [
   {
     icon: PenTool,
     title: "Pizarra táctica",
-    body: "Jugadas, alineaciones y ejercicios (fútbol hoy; más deportes en camino), con planificación por mesociclos.",
+    body: "Jugadas, alineaciones y ejercicios para tus equipos (fútbol hoy; más deportes en camino).",
+    roles: "escuelas",
+  },
+  {
+    icon: ClipboardList,
+    title: "Planificación del entrenamiento",
+    body: "Mesociclos y microciclos por equipo, sesiones y carga de cada entrenamiento (RPE).",
     roles: "escuelas",
   },
 ] as const;

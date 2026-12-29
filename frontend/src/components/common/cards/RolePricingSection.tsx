@@ -166,6 +166,7 @@ export const rolePricingConfigs: Record<string, RolePricingConfig> = {
         benefits: [
           'Hasta 50 alumnos',
           'Gestión de equipos y asistencia',
+          'Planificación del entrenamiento por mesociclos',
           'Pagos en línea: Wompi + Mercado Pago incluidos',
           'Página web de tu escuela con inscripción en línea',
           'App para padres (consulta básica)',

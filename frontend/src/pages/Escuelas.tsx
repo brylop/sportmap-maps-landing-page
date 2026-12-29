@@ -15,7 +15,10 @@ import {
   Smartphone,
   Star,
   ArrowRight,
-  Zap
+  Zap,
+  ClipboardList,
+  PenTool,
+  Globe
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -91,6 +94,24 @@ const features = [
     description: "Genera diplomas y certificados automáticamente, verificables en línea con su folio.",
     icon: Award,
     color: "text-sport-warning"
+  },
+  {
+    title: "Planificación del entrenamiento",
+    description: "Planifica por mesociclos y microciclos, arma las sesiones de cada equipo y registra la carga (RPE) para ver cómo responde el grupo.",
+    icon: ClipboardList,
+    color: "text-sport-primary"
+  },
+  {
+    title: "Pizarra táctica",
+    description: "Dibuja jugadas, alineaciones y ejercicios para tus equipos (fútbol hoy; más deportes en camino).",
+    icon: PenTool,
+    color: "text-sport-accent"
+  },
+  {
+    title: "Página web de tu escuela",
+    description: "Página pública con 4 diseños y botón de inscripción en línea. El dominio propio es del plan Enterprise.",
+    icon: Globe,
+    color: "text-sport-info"
   }
 ];
 
