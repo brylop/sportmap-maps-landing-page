@@ -37,6 +37,7 @@ import { pagos2Posts } from "./blog/pagos-2";
 import { futbolEntrenamientoPosts } from "./blog/futbol-entrenamiento";
 import { futbolEntrenamiento2Posts } from "./blog/futbol-entrenamiento-2";
 import { rendimientoDeportivoPosts } from "./blog/rendimiento-deportivo";
+import { herramientasDeportePosts } from "./blog/herramientas-deporte";
 import { entrenamientoMultideportePosts } from "./blog/entrenamiento-multideporte";
 
 export type BlogCategory =
@@ -595,6 +596,7 @@ export const blogPosts: BlogPost[] = [
   ...futbolEntrenamientoPosts,
   ...futbolEntrenamiento2Posts,
   ...rendimientoDeportivoPosts,
+  ...herramientasDeportePosts,
   ...entrenamientoMultideportePosts,
 ];
 
