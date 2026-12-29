@@ -128,7 +128,7 @@ Acabo de usar la calculadora ROI y mis números son:
   return (
     <div className="min-h-screen bg-background">
       <SEO
-        title="Calculadora ROI: ¿Cuánto te cuesta NO digitalizar tu academia? | SportMaps"
+        title="Calculadora ROI: ¿Cuánto te cuesta NO digitalizar tu academia?"
         description="Calcula en 30 segundos cuánto pierdes al año en cobranza manual, mora y no-shows. Compara con SportMaps Pro y ve tu ROI real."
         url="https://sportmaps.co/calculadora"
         canonical="https://sportmaps.co/calculadora"

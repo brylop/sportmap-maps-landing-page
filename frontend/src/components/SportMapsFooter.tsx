@@ -143,6 +143,11 @@ export function SportMapsFooter() {
                 </Link>
               </li>
               <li>
+                <Link to="/herramientas" className="text-muted-foreground hover:text-sport-primary transition-colors">
+                  Herramientas gratis
+                </Link>
+              </li>
+              <li>
                 <Link to="/planes" className="text-muted-foreground hover:text-sport-primary transition-colors">
                   Planes y Precios
                 </Link>

@@ -50,6 +50,7 @@ const STATIC_ROUTES = [
   { loc: '/cobrar-con-bre-b', changefreq: 'monthly', priority: '0.9' },
   { loc: '/sportmaps-en-tu-pais', changefreq: 'monthly', priority: '0.5' },
   { loc: '/calculadora', changefreq: 'monthly', priority: '0.9' },
+  { loc: '/herramientas', changefreq: 'weekly', priority: '0.9' },
   { loc: '/casos-exito', changefreq: 'monthly', priority: '0.7' },
   { loc: '/sobre-nosotros', changefreq: 'monthly', priority: '0.7' },
   { loc: '/partners', changefreq: 'monthly', priority: '0.7' },
@@ -103,6 +104,9 @@ async function main() {
 
   const today = new Date().toISOString().slice(0, 10);
 
+  // Herramientas gratis: un JSON compartido con la app (src/data/herramientas.json).
+  const herramientas = JSON.parse(await readFile(resolve(projectRoot, 'src/data/herramientas.json'), 'utf-8'));
+
   const urls = [
     ...STATIC_ROUTES.map((r) => ({ ...r, lastmod: today })),
     ...blogPosts.map((p) => ({
@@ -110,6 +114,12 @@ async function main() {
       lastmod: (p.isoDateModified || p.isoDate || today).slice(0, 10),
       changefreq: 'monthly',
       priority: '0.75',
+    })),
+    ...herramientas.map((h) => ({
+      loc: `/herramientas/${h.slug}`,
+      lastmod: today,
+      changefreq: 'monthly',
+      priority: '0.8',
     })),
     ...comparisons.map((c) => ({
       loc: `/comparar/${c.slug}`,

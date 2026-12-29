@@ -424,6 +424,7 @@ export const operacionPosts: BlogPost[] = [
         content:
           "Macrociclo (la temporada) → mesociclo (un mes, un objetivo) → microciclo (una semana) → sesión. Marca los partidos primero, porque ordenan toda la semana. Registra un número de esfuerzo por sesión (RPE de 0 a 10) y sus minutos: con eso ya puedes comparar semanas.",
       },
+      { type: "calculator", kind: "planificador-mesociclo" },
       { type: "h2", content: "Los niveles de la planificación" },
       {
         type: "table",
@@ -1026,6 +1027,143 @@ export const operacionPosts: BlogPost[] = [
         question: "¿Cómo se inscriben las familias desde la página?",
         answer:
           "La escuela comparte su enlace o código QR de inscripción, que lleva a un formulario para los datos del acudiente y del atleta. Las solicitudes llegan ordenadas a la escuela en lugar de llegar como mensajes sueltos.",
+      },
+    ],
+  },
+  // ─────────────────────────────────────────────
+  // Batería de pruebas técnicas y físicas (caso de un club de voleibol)
+  // ─────────────────────────────────────────────
+  {
+    slug: "bateria-de-pruebas-tecnicas-y-fisicas-escuela-voleibol",
+    title: "Batería de pruebas técnicas y físicas en una escuela de voleibol: cómo armarla, calificarla en tres niveles y medir el progreso",
+    excerpt:
+      "El método de un club de voleibol: 20 balones por fundamento, pruebas físicas de un minuto, niveles ALTO, MEDIO y BAJO y progreso de cada jugador contra sí mismo. Con calculadora gratis.",
+    category: "Guías",
+    readTime: "7 min",
+    date: "28 Dic 2026",
+    isoDate: "2026-12-28",
+    ...EQUIPO,
+    heroGradient: "from-sport-primary to-sport-accent",
+    body: [
+      {
+        type: "p",
+        content:
+          "Una batería de pruebas es un conjunto fijo de ejercicios que se repite igual a todos los jugadores para medir su técnica y su condición física. Un club de voleibol de Bogotá, cliente de SportMaps, nos pidió llevar a la plataforma el manual de pruebas que usaba en una hoja de cálculo: balones lanzados por fundamento, pruebas físicas de un minuto y una calificación en tres niveles. Este artículo explica el método para que cualquier escuela, de voleibol o de otro deporte, pueda copiarlo.",
+      },
+      { type: "h2", content: "En resumen" },
+      {
+        type: "callout",
+        variant: "tip",
+        content:
+          "Mide siempre lo mismo y en las mismas condiciones: número fijo de intentos por gesto técnico, pruebas físicas de duración fija y una regla clara para calificar (por ejemplo ALTO desde 75 % de aciertos y BAJO por debajo de 50 %). Repite cada trimestre y compara a cada jugador contra su propio resultado anterior, no contra el grupo.",
+      },
+      { type: "calculator", kind: "bateria-tecnica" },
+      { type: "h2", content: "Parte 1: pruebas técnicas con número fijo de balones" },
+      {
+        type: "p",
+        content:
+          "El club evalúa cada fundamento con 20 balones. El entrenador cuenta los aciertos y el porcentaje sale de dividir aciertos entre intentos. Los fundamentos que usaron son saque (por zonas), recepción, armado, levantada, ataque y defensa. No todos los jugadores se evalúan en todo: el armado es solo para pasadores y el ataque no se evalúa a los líberos.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Saque: 20 balones repartidos por las zonas de destino que defina el club.",
+          "Recepción: 20 balones recibidos y calificados por calidad (por ejemplo con una escala de pase perfecto a error).",
+          "Armado y levantada: 20 balones por jugador, según su rol en la cancha.",
+          "Ataque: 20 balones atacados desde la zona que corresponde a su posición.",
+          "Defensa: 20 balones, con su criterio de defensa positiva o de recuperación.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "info",
+        content:
+          "Define el criterio de acierto por escrito antes de empezar. Si cada entrenador cuenta a su manera, los resultados no se pueden comparar entre grupos ni entre trimestres.",
+      },
+      { type: "h2", content: "Parte 2: pruebas físicas de un minuto" },
+      {
+        type: "p",
+        content:
+          "Para lo físico el club usa pruebas de repeticiones en un minuto: abdominales, flexiones, lumbares y sentadillas, más flexibilidad con dos intentos. A cada resultado se le asigna un nivel ALTO, MEDIO o BAJO con un baremo por edad y sexo, porque 20 flexiones no significan lo mismo en un niño de 9 años que en un jugador de 16.",
+      },
+      {
+        type: "p",
+        content:
+          "Para construir tu baremo no inventes cifras: parte de baterías publicadas, como FITNESSGRAM, y ajústalas con los resultados reales de tu propia escuela después de un par de rondas de pruebas. Marca como orientativo todo valor que no venga de una fuente.",
+      },
+      { type: "h2", content: "Parte 3: calificar en tres niveles" },
+      {
+        type: "table",
+        headers: ["Nivel", "Regla de ejemplo", "Qué hace el entrenador"],
+        rows: [
+          ["ALTO", "75 % o más de aciertos", "Reta al jugador con ejercicios de mayor dificultad"],
+          ["MEDIO", "Entre 50 % y 75 %", "Mantiene la carga y consolida el gesto"],
+          ["BAJO", "Menos de 50 %", "Refuerza la técnica en grupos pequeños"],
+        ],
+      },
+      {
+        type: "p",
+        content:
+          "Los umbrales son una decisión de cada club. Lo importante es que el técnico y el físico se califiquen por separado: un jugador puede tener excelente técnica y poca resistencia, y el plan de trabajo es distinto.",
+      },
+      { type: "h2", content: "Parte 4: el progreso se mide contra uno mismo" },
+      {
+        type: "p",
+        content:
+          "Las medidas y los saltos, en centímetros, se comparan con el resultado anterior del mismo jugador. Así el niño que sube de 34 a 38 cm en el salto ve su avance aunque todavía no esté en el nivel de los mayores. Esto es especialmente importante en formación, donde dos niños de la misma categoría pueden diferir en casi un año de edad y en madurez física.",
+      },
+      { type: "calculator", kind: "progreso-medidas" },
+      { type: "h2", content: "Cómo organizarlo en el año" },
+      {
+        type: "ol",
+        items: [
+          "Define la batería: qué pruebas, cuántos intentos y cómo se cuenta un acierto.",
+          "Escribe el baremo por edad y sexo y márcalo como orientativo hasta tener datos propios.",
+          "Evalúa al inicio de la temporada y repite cada trimestre, en las mismas condiciones.",
+          "Entrega un informe individual por jugador con lo técnico, lo físico y su progreso.",
+          "Usa los resultados para armar grupos de trabajo y, si hay convocatorias, para decidir con criterios iguales para todos.",
+        ],
+      },
+      { type: "h2", content: "Cómo lo maneja SportMaps" },
+      {
+        type: "p",
+        content:
+          "SportMaps incorporó un módulo de baterías de pruebas: la escuela define las pruebas y su baremo, los entrenadores anotan los resultados desde el celular, el sistema califica ALTO, MEDIO o BAJO y arma el informe individual de cada deportista, con su progreso entre pruebas. Si quieres probar el método antes de montarlo, usa la calculadora de este artículo: no pide registro.",
+      },
+      {
+        type: "cta",
+        title: "Lleva tus pruebas del Excel a la cancha",
+        description: "Gratis hasta 20 alumnos, sin tarjeta.",
+        href: "/escuelas",
+        label: "Conoce SportMaps para escuelas",
+      },
+    ],
+    related: [
+      "planificacion-entrenamiento-mesociclos-escuela",
+      "categorias-por-ano-de-nacimiento-futbol-formativo",
+    ],
+    about: ["batería de pruebas deportivas", "evaluación técnica y física", "voleibol formativo"],
+    mentions: ["FITNESSGRAM", "SportMaps"],
+    faqs: [
+      {
+        question: "¿Qué es una batería de pruebas deportivas?",
+        answer:
+          "Es un conjunto fijo de ejercicios técnicos y físicos que se aplica igual a todos los deportistas para medir su nivel y su progreso en el tiempo.",
+      },
+      {
+        question: "¿Cómo se califica una prueba técnica por porcentaje?",
+        answer:
+          "Se divide el número de aciertos entre los intentos. Con 20 balones, 15 aciertos son 75 %. Luego se compara con unos umbrales del club, por ejemplo ALTO desde 75 % y BAJO por debajo de 50 %.",
+      },
+      {
+        question: "¿Cada cuánto se repiten las pruebas?",
+        answer:
+          "Una al inicio de la temporada y una por trimestre es una frecuencia habitual, siempre en las mismas condiciones.",
+      },
+      {
+        question: "¿Se puede usar en otros deportes?",
+        answer:
+          "Sí. Funciona con cualquier deporte que tenga gestos repetibles, como tiros, pases o saques, y con pruebas físicas de duración o repeticiones fijas.",
       },
     ],
   },

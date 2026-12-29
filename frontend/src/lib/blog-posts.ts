@@ -64,7 +64,7 @@ export type ContentBlock =
   | { type: "callout"; variant: "info" | "tip" | "warning"; content: string }
   | { type: "table"; headers: string[]; rows: string[][] }
   | { type: "cta"; title: string; description: string; href: string; label: string }
-  | { type: "calculator"; kind: "costo-entrenador" | "punto-equilibrio" | "categoria-por-anio" };
+  | { type: "calculator"; kind: string };
 
 export interface BlogPost {
   slug: string;

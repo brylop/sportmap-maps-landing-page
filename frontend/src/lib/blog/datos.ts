@@ -890,6 +890,7 @@ export const datosPosts: BlogPost[] = [
         content:
           "Abre inscripciones antes del regreso a clases, cobra la matrícula una vez al año, decide por escrito qué pasa con la mensualidad en vacaciones y ten listos a tus deportistas escolares antes del cierre de inscripciones de los Juegos Intercolegiados (en 2026 fue el 30 de abril).",
       },
+      { type: "calculator", kind: "planificador-temporada" },
       { type: "h2", content: "Fechas escolares 2026 (calendario A, Bogotá)" },
       {
         type: "table",

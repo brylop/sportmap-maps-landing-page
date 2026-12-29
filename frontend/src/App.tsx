@@ -49,6 +49,8 @@ const SportMapsEnTuPais = lazy(() => import("./pages/SportMapsEnTuPais"));
 const CobrarConBreB = lazy(() => import("./pages/CobrarConBreB"));
 const Comparar = lazy(() => import("./pages/Comparar"));
 const Calculadora = lazy(() => import("./pages/Calculadora"));
+const Herramientas = lazy(() => import("./pages/Herramientas"));
+const Herramienta = lazy(() => import("./pages/Herramienta"));
 const HelpArticle = lazy(() => import("./pages/HelpArticle"));
 
 const queryClient = new QueryClient();
@@ -75,6 +77,8 @@ const App = () => (
               <Route path="/cobrar-con-bre-b" element={<CobrarConBreB />} />
               <Route path="/comparar/:competidor" element={<Comparar />} />
               <Route path="/calculadora" element={<Calculadora />} />
+              <Route path="/herramientas" element={<Herramientas />} />
+              <Route path="/herramientas/:slug" element={<Herramienta />} />
               <Route path="/ayuda" element={<CentroAyuda />} />
               <Route path="/ayuda/:slug" element={<HelpArticle />} />
               <Route path="/tratamiento-datos" element={<TratamientoDatos />} />
