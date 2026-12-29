@@ -26,6 +26,8 @@ import {
   type ContentBlock,
 } from "@/lib/blog-posts";
 
+import { BlogCalculator } from "@/components/blog/BlogCalculator";
+
 const SITE_URL = "https://sportmaps.co";
 
 export default function BlogPost() {
@@ -428,6 +430,8 @@ function ContentBlockRenderer({ block }: { block: ContentBlock }) {
           </table>
         </div>
       );
+    case "calculator":
+      return <BlogCalculator kind={block.kind} />;
     case "cta":
       return (
         <div className="my-12 rounded-2xl border border-sport-primary/40 bg-gradient-to-br from-sport-primary/10 to-sport-accent/10 p-6 md:p-8 text-center">

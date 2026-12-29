@@ -40,6 +40,7 @@ export const montarAcademiaPosts: BlogPost[] = [
         content:
           "Guía orientativa, no asesoría legal ni sanitaria. La vigilancia de piscinas la hacen la alcaldía y la secretaría de salud de cada municipio: confirma con ellas qué te aplica antes de firmar un contrato o abrir.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "¿Piscina propia o alquilada?" },
       {
         type: "table",

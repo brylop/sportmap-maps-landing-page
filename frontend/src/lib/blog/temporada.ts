@@ -272,6 +272,7 @@ export const temporadaPosts: BlogPost[] = [
         content:
           "Vende semanas sueltas, fija un mínimo para abrir y un máximo por profesor, confirma póliza y permiso del escenario antes de publicar y calcula el precio con la fórmula de punto de equilibrio. El vacacional rinde dos veces: por lo que recauda en diciembre y enero, y por los vacacionistas que se quedan como alumnos del año.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "¿Cuándo hacerlo?" },
       {
         type: "p",

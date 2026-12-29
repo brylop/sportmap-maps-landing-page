@@ -34,6 +34,7 @@ export const guiasPosts: BlogPost[] = [
         content:
           "Precio = (costos del mes ÷ alumnos que pagan) ÷ (1 − margen). Calcula con la tasa real de pago, no con el 100 %, y revisa el precio una vez al año, después del aumento del salario mínimo, que en 2026 quedó en $1.750.905.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "Por qué copiar el precio del vecino sale caro" },
       {
         type: "p",
@@ -1360,6 +1361,7 @@ export const guiasPosts: BlogPost[] = [
         content:
           "Guía orientativa, no asesoría legal, contable ni tributaria. Los trámites y requisitos cambian por municipio; confirma cada paso con la entidad correspondiente y con un contador.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "Paso 1. Define la propuesta" },
       {
         type: "ul",

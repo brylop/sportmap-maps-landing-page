@@ -705,6 +705,7 @@ export const negocioPosts: BlogPost[] = [
         content:
           "Un ajuste anual, anunciado con 30 a 45 días, con una cifra en pesos (no solo un porcentaje), una razón concreta y una fecha exacta de entrada en vigencia. Antes de fijar el número, calcula cuánto subieron tus costos y cuántos alumnos podrías perder sin quedar peor que hoy.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "¿Cuándo conviene subir la mensualidad?" },
       {
         type: "ul",

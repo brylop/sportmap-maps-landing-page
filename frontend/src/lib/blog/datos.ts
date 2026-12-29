@@ -272,6 +272,7 @@ export const datosPosts: BlogPost[] = [
         content:
           "El precio depende más de quién está detrás de la escuela (alcaldía, caja de compensación, escuela de barrio, club profesional) que de la ciudad. Pocas escuelas publican su tarifa: las cifras de esta guía son las que sí lo hacen, con su año. Cuando compares, suma inscripción, uniforme y póliza, no solo la mensualidad.",
       },
+      { type: "calculator", kind: "punto-equilibrio" },
       { type: "h2", content: "Tabla de precios publicados" },
       {
         type: "table",
@@ -1089,6 +1090,7 @@ export const datosPosts: BlogPost[] = [
         content:
           "El ingreso depende del modelo de contrato (nómina o prestación de servicios), de las horas y del nivel de los deportistas. Si diriges una escuela, compara siempre el costo total del entrenador para ti, no solo el valor que recibe.",
       },
+      { type: "calculator", kind: "costo-entrenador" },
       { type: "h2", content: "Honorarios públicos de referencia: IDRD Bogotá" },
       {
         type: "table",

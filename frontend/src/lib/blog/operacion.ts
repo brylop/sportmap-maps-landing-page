@@ -237,6 +237,7 @@ export const operacionPosts: BlogPost[] = [
         content:
           "Para saber la categoría de un jugador, mira su año de nacimiento y el reglamento del torneo al que vas. En 2026, «Sub-15» en la Difútbol significa nacidos en 2011 o después. Dentro de tu escuela puedes agrupar por año (Categoría 2014) o por bandas de dos años, pero los equipos que compiten deben respetar el corte del torneo.",
       },
+      { type: "calculator", kind: "categoria-por-anio" },
       { type: "h2", content: "Tabla 2026: categorías del Campeonato Nacional Interclubes (Difútbol)" },
       {
         type: "p",
