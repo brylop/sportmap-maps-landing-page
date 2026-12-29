@@ -12,6 +12,7 @@ import {
   CuotaEvento,
   DescuentoHermanos,
 } from "./toolsDeporte";
+import { CalculadoraUnaRepeticionMaxima, RitmosCarrera, SeriesNatacionCss, PlanificadorTapering } from "./toolsDeporte2";
 
 /** slug de la herramienta → su calculadora. Los metadatos viven en src/data/herramientas.json. */
 export const TOOL_WIDGETS: Record<string, ComponentType> = {
@@ -28,4 +29,8 @@ export const TOOL_WIDGETS: Record<string, ComponentType> = {
   "cuota-evento": CuotaEvento,
   "descuento-hermanos": DescuentoHermanos,
   "categoria-por-anio": CategoriaPorAnio,
+  "calculadora-1rm": CalculadoraUnaRepeticionMaxima,
+  "ritmos-de-carrera": RitmosCarrera,
+  "series-natacion-css": SeriesNatacionCss,
+  "planificador-tapering": PlanificadorTapering,
 };
